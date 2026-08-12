@@ -1,0 +1,20 @@
+{
+  "name": "gmv-attribution-analyzer",
+  "version": "1.0.0",
+  "description": "可解释的SKU级GMV变动分解、根因诊断与行动优先级分析器。",
+  "main": "src/cli.js",
+  "scripts": {
+    "start": "node src/cli.js",
+    "demo:generate": "node examples/synthetic-demo/generate.js",
+    "demo": "npm run demo:generate && node src/cli.js --input examples/synthetic-demo/input.xlsx --output examples/synthetic-demo/output.xlsx && npm run demo:verify",
+    "demo:verify": "node examples/synthetic-demo/verify.js",
+    "test": "node --test tests/*.test.js",
+    "lint": "node --check src/cli.js && node --check src/attribution.js && node --check src/validator.js && node --check src/excel-io.js",
+    "help": "node src/cli.js --help"
+  },
+  "keywords": ["gmv", "attribution", "ecommerce", "sku", "shapley", "excel", "diagnostics"],
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "dependencies": { "exceljs": "^4.4.0" },
+  "overrides": { "uuid": "^11.1.1" }
+}

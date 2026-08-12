@@ -1,0 +1,4 @@
+interface:
+  display_name: "GMV Attribution Analyzer"
+  short_description: "Explain SKU-level GMV movements and prioritize actions"
+  default_prompt: "Use $gmv-attribution-analyzer to validate this SKU workbook, reconcile GMV, explain the main drivers, and produce a prioritized action report."

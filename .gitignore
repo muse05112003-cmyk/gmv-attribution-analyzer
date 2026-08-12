@@ -1,0 +1,8 @@
+node_modules/
+output/
+*.log
+.env
+.DS_Store
+examples/authorized-demo/*.xlsx
+!examples/authorized-demo/.gitkeep
+example/
